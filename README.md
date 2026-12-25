@@ -32,7 +32,7 @@ passwordless-sudo check       # エージェント向け。1行出力と終了�
 install -m 0755 passwordless-sudo ~/.local/bin/passwordless-sudo
 ```
 
-依存: bash、systemd、visudo（sudo）、python3（`status` の残り時間表示のみ）
+依存: bash、systemd、visudo（sudo）
 
 ## 注意
 
